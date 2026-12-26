@@ -1,2 +1,4 @@
 # demo-repo
-first repo of my github 
+first repo of my GitHub .
+Author - Rudra Pratap
+
